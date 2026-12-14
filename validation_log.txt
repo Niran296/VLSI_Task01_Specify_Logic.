@@ -1,0 +1,4 @@
+Practice dataset checked: 16 rows, mismatches=0
+T01 | Normal input (T08: reset=0, enable=1, input_a=1, input_b=1) | expected=1 | observed=1 | PASS
+T02 | Missing or empty input (T17_SYNTH: input_a blank) | expected=ERROR: MISSING_INPUT (input_a) | observed=ERROR: MISSING_INPUT (input_a) | PASS
+T03 | Constraint violation (T18_SYNTH: input_a=2) | expected=ERROR: CONSTRAINT_VIOLATION (input_a=2) | observed=ERROR: CONSTRAINT_VIOLATION (input_a=2) | PASS

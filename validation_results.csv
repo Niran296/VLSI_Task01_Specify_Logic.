@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (T08: reset=0, enable=1, input_a=1, input_b=1)",1,1,PASS,evidence/validation_log.txt
+T02,Missing or empty input (T17_SYNTH: input_a blank),ERROR: MISSING_INPUT (input_a),ERROR: MISSING_INPUT (input_a),PASS,evidence/validation_log.txt
+T03,Constraint violation (T18_SYNTH: input_a=2),ERROR: CONSTRAINT_VIOLATION (input_a=2),ERROR: CONSTRAINT_VIOLATION (input_a=2),PASS,evidence/validation_log.txt
